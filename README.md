@@ -10,9 +10,9 @@ Search logs, follow related events across services and mask sensitive values bef
 2. Run `Get-FileHash .\RequestTrail-Windows-x64.zip -Algorithm SHA256` in PowerShell and compare the hash with the ZIP entry in `SHA256SUMS`. The current Windows build is unsigned.
 3. Extract the entire ZIP and run `RequestTrail.exe`.
 
-### macOS
+### macOS · Apple Silicon
 
-The Apple Silicon download is pending signing and notarization.
+Download `RequestTrail-macOS-arm64.dmg`, open the disk image and drag **Request Trail** to **Applications**. This Apple Silicon build is signed with Developer ID and notarized by Apple.
 
 ### Desktop Pro early access
 
